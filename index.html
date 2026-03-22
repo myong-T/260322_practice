@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>정투상도 학습</title>
+
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+    }
+
+    body {
+      display: flex;
+    }
+
+    #left {
+      width: 50%;
+      height: 100vh;
+      background: #222;
+    }
+
+    #right {
+      width: 50%;
+      height: 100vh;
+      border-left: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="left"></div>
+  <canvas id="right"></canvas>
+
+  <!-- ✅ 이게 핵심 -->
+  <script type="module" src="./main.js"></script>
+
+</body>
+</html>
